@@ -1,5 +1,9 @@
 # TradePredictor261
 
+TL;DR this will be refactored soon.
+
+------
+
 Villager trade predictor for Minecraft Java Edition 26.1 and later.
 
 Since 26.1, villager trades are rolled from a random sequence derived from the world seed and the trade set id
